@@ -741,12 +741,26 @@ a:hover{
    font-size: 20px;
    text-align:center
  }
-.footermain{
+.footercontain{
    display: flex;
    flex-direction: column;
+   align-items:center;
   
  }
- .icon3 p{
-   text-align: justify;
+ .element{
+   width: 100%;
+   height: 80vh;
+ }
+ .mail{
+   align-items: center;
+ }
+ .just{
+   font-size: 18px;
+ }
+ .copy{
+   text-align:center;
+ }
+ .diva{
+   overflow-x: hidden;
  }
 }

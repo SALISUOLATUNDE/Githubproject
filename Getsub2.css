@@ -681,4 +681,72 @@ a:hover{
    display:flex;
    flex-direction: column;
 }
+.servbutton{
+   width: 180px;
+   margin-left: 10px;
+}
+.gate, gate2{
+   font-size: 48px;
+}
+.smilinimg{
+   display: none;
+}
+.feat{
+   width: 150px;
+}
+.soft{
+   font-size: 48px;
  }
+
+ .smilecontain p{
+   width: 80vw;
+   font-size: 18px;
+ }
+ .Support{
+   width: 300px;
+   height: 100px;
+   font-size: 20px;
+   text-align:center
+ }
+ .locked{
+   display: none;
+ }
+ .feat2{
+   width: 150px;
+ }
+ .seam{
+   font-size: 48px;
+ }
+ .learn{
+   width: 200px;
+   height: 60px;
+   font-size: 20px;
+   text-align:center
+ }
+ .fifty{
+   display: none;
+ }
+ .whycontain{
+   width: 100%;
+   margin: 0px;
+   padding: 0px;
+ }
+ .why1{
+   font-size: 48px;
+   line-height: 1.2;
+ }
+ .learn2{
+   width: 200px;
+   height: 60px;
+   font-size: 20px;
+   text-align:center
+ }
+.footermain{
+   display: flex;
+   flex-direction: column;
+  
+ }
+ .icon3 p{
+   text-align: justify;
+ }
+}

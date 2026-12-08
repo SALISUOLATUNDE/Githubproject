@@ -1,17 +1,18 @@
 *{
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-}
-body{
-    overflow-x: hidden;
-    background-color: #f6f6f6;
-    margin: 8px 12px;
+   }
+   body{
+      overflow-x: hidden;
+      background-color: #f6f6f6;
+      margin: 8px 12px;
+      box-sizing: border-box;
     
 }
 .navbar{ 
     width: 100%;
     padding: 15px;
+    overflow: hidden;
 }
 .navcontent{
     border-width: 1.5px ;
@@ -703,7 +704,7 @@ a:hover{
    font-size: 18px;
  }
  .Support{
-   width: 300px;
+   width: 200px;
    height: 100px;
    font-size: 20px;
    text-align:center
@@ -760,7 +761,6 @@ a:hover{
  .copy{
    text-align:center;
  }
- .diva{
-   overflow-x: hidden;
- }
+ 
+
 }
